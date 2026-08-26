@@ -1,0 +1,26 @@
+{
+  "contactos": [
+    {
+      "id": "1d3f",
+      "nombre": "Gustavo Adolfo Bolaños dorado",
+      "telefono": "3217532037",
+      "correo": "gabodorado@gmail.com",
+      "etiqueta": "profe"
+    },
+    {
+      "nombre": "Camila Duque",
+      "telefono": "3022632465",
+      "correo": "camiladuque019@gmail.com",
+      "etiqueta": "Chef",
+      "id": "PLOdlfvENB4"
+    },
+    {
+      "nombre": "Mateo Guerra",
+      "telefono": "3022718875",
+      "correo": "arangoluismateo@gmail.com",
+      "etiqueta": "Asesor comercial",
+      "id": "2AkhNzSPwr8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
