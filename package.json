@@ -1,8 +1,20 @@
 {
   "name": "agenda-adso",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "homepage": "https://github.com/Cami-Duquee019/adso-agenda#readme",
+  "bugs": {
+    "url": "https://github.com/Cami-Duquee019/adso-agenda/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cami-Duquee019/adso-agenda.git"
+  },
+  "license": "ISC",
+  "author": "Camila Duque",
   "type": "module",
+  "main": "eslint.config.js",
   "scripts": {
     "dev": "vite",
     "server": "json-server --watch db.json --port 3002",
