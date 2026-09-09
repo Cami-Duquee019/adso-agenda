@@ -20,6 +20,27 @@
       "correo": "arangoluismateo@gmail.com",
       "etiqueta": "Asesor comercial",
       "id": "2AkhNzSPwr8"
+    },
+    {
+      "nombre": "Andrés López",
+      "telefono": "3054786524",
+      "correo": "andreslopez11@gmail.com",
+      "etiqueta": "Carnicero ",
+      "id": "WNahw74a02I"
+    },
+    {
+      "nombre": "Jeremy Carvajal",
+      "telefono": "3255674582",
+      "correo": "jeremy@gmail.com",
+      "etiqueta": "Conductor",
+      "id": "JyE2uyoqmno"
+    },
+    {
+      "nombre": "Isabella Perez",
+      "telefono": "3054786524",
+      "correo": "isaperez@gmail.com",
+      "etiqueta": "Peleadora",
+      "id": "c-2eWPLcw6w"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
